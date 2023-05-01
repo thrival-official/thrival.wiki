@@ -2,9 +2,9 @@
 
 [🔭 Overview](#overview)
 
-[🏆 Essential Reading/Viewing](#essential-reading/viewing)
+[📚 Essential Content](#essential-content)
 
-[🗣 Organic Leaders](#organic-leaders)
+[👥 Organic Leaders](#organic-leaders)
 
 [🌻 Thrival Contributions](#thrival-contributions)
 
@@ -30,11 +30,16 @@ Metamodernism is a multifaceted movement that seeks to move beyond the limitatio
 
 ---
 
-## #Essential Reading/Viewing
+## #Essential Content
 
 📺 [What is Metamodernism? | The Living Philosophy](https://www.youtube.com/watch?v=kl0caFRFoms)
 
+📺 [Metamodernism 101: What Does 'Metamodern' Mean?
+ | Brendan Graham Dempsey](https://www.youtube.com/watch?v=9BzD3wUEMaQ)
+
 📖 [The Metamodernism of Hanzi Freinacht](https://boingboing.net/2022/05/22/the-metamodernism-of-hanzi-freinacht.html)
+
+🔊 [Post-Structuralism, Postmodernism, and... Metamodernism?](https://revolutionaryleftradio.libsyn.com/post-structuralism-postmodernism-and-metamodernism)
 
 [back to top][top]
 
