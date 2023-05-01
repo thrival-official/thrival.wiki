@@ -18,7 +18,7 @@ Thrival is a community to agitate and educate toward a new western culture. A co
 
 We recognize qualitative results are driven by quantitative changes and build critical mass behind revolutionary enlightenment by growing support behind the following ideas:
 
-+ 🤝 Metamodernism to exceed and include postmodernism for a cultural enlightenment rooted in agonism over antagonism and sincerity over irony.
++ 🤝 [Metamodernism](metamodernism) to exceed and include postmodernism for a cultural enlightenment rooted in agonism over antagonism and sincerity over irony.
 
 + ✅ Economic democracy to exceed and include political democracy for a political enlightenment rooted in positive rights over negative rights and protopia over utopia.
 
@@ -79,7 +79,7 @@ All individuals have the right to participate in cultural life and to enjoy the 
 | Community Member | A reader who regularly comments and contributes [subreddit][sub] content |
 | Contributor | Someone who's formally contributed content for Thrival publication |
 | Member | Someone who financially supports Thrival |
-| Tean Member | Someone who is a formal member of the Thrival Committee |
+| Team Member | Someone who is a formal member of the Thrival Committee |
 
 [back to top][top]
 
