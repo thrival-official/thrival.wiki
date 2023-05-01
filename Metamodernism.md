@@ -6,6 +6,8 @@
 
 [🗣 Organic Leaders](#organic-leaders)
 
+[🌻 Thrival Contributions](#thrival-contributions)
+
 ---
 
 ## #Overview
@@ -55,5 +57,7 @@ Primary leaders within the metamodern movement appear to be:
 🔜
 
 [back to top][top]
+
+---
 
 [top]: #contents
